@@ -54,7 +54,7 @@ const SignUp = () => {
 
     };
     return (
-        <main className="login-page">
+        <div className="login-page">
             <section className="login-card" aria-labelledby="signup-title">
                 <p className="login-eyebrow">Join dewbloom</p>
                 <p className="login-intro text-center">Sign up to start your herbal skincare journey.</p>
@@ -101,7 +101,7 @@ const SignUp = () => {
                     Already have an account? <a href="/login">Sign in</a>
                 </p>
             </section>
-        </main>
+        </div>
     );
 };
 

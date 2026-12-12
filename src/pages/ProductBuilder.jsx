@@ -127,7 +127,7 @@ useEffect(() => {
   };
 
   return (
-    <main className="product-builder-page">
+    <div className="product-builder-page">
       <h1 className="text-4xl font-bold text-center my-8">Build Your Own Product</h1>
             <p className="product-builder-intro eyebrow text-center">
         Create a custom product tailored to your preferences
@@ -237,7 +237,7 @@ useEffect(() => {
           )
         }
       </form>
-    </main>
+    </div>
   );
 };
 

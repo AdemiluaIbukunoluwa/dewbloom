@@ -22,13 +22,14 @@ const IngredientButton = ({
           type="button"
           value={name}
           className={className}
+          aria-pressed={selected}
           disabled={disabled}
           onClick={onClick}
         >
           {name}
         </button>
       ) : (
-        <span className={className} aria-disabled="true">{name}</span>
+        <span className={className}>{name}</span>
       )}
       <IngredientInfoButton name={name} info={info} ingredientId={ingredientId} />
     </div>

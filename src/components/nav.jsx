@@ -42,7 +42,7 @@ const Navigation = () => {
                             <li><a href="/#products">Shop</a></li>
                             <li><a href="/#about">About</a></li>
                             <li><a href="/#contact">Contact</a></li>
-                            <li><a href="/cart"><CartLogo /></a></li>
+                            <li><a href="/cart" aria-label="Cart"><CartLogo /></a></li>
                             <li><a className="nav-btn" href={user ? "/profile" : "/login"}>{user ? "Profile" : "Sign In"}</a></li>
                         </>
                     )}

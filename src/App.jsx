@@ -18,31 +18,34 @@ import Orders from './pages/Orders'
 function App() {
   return (
     <>
+      <a className="skip-link" href="#main-content">Skip to main content</a>
       <Navigation />
-      <Routes>
-        <Route path="/login" element={<Login />} />
-        <Route path="/signup" element={<SignUp />} />
-        <Route path="/" element={<Home />} />
-        <Route path="*" element={<Navigate to="/" />} />
-        <Route path="/product/:name" element={<ProductPage />} />
+      <main id="main-content" tabIndex="-1">
+        <Routes>
+          <Route path="/login" element={<Login />} />
+          <Route path="/signup" element={<SignUp />} />
+          <Route path="/" element={<Home />} />
+          <Route path="*" element={<Navigate to="/" />} />
+          <Route path="/product/:name" element={<ProductPage />} />
 
-        <Route element={<RequireAuth />}>
-        <Route path="/product-builder" element={<ProductBuilder />} />
-          <Route path="/cart" element={<CartPage />} />
-          <Route path="/profile" element={<Profile />} />
-          <Route path="/checkout" element={<CheckoutForm />} />
-          <Route path="/return" element={<CheckoutReturn />} />
-          <Route path="/orders" element={<Orders />} />
-        </Route>
-        <Route element={<RequireAuth adminOnly />}>
-          <Route path="/admin" element={<Navigate to="/admin/portal" replace />} />
-          <Route path="/admin/portal" element={<AdminPortal />}>
-            <Route index element={<Navigate to="orders" replace />} />
-            <Route path="orders" element={<UserOrders />} />
-            <Route path="stock" element={<StockMgmt />} />
+          <Route element={<RequireAuth />}>
+            <Route path="/product-builder" element={<ProductBuilder />} />
+            <Route path="/cart" element={<CartPage />} />
+            <Route path="/profile" element={<Profile />} />
+            <Route path="/checkout" element={<CheckoutForm />} />
+            <Route path="/return" element={<CheckoutReturn />} />
+            <Route path="/orders" element={<Orders />} />
           </Route>
-        </Route>
-      </Routes>
+          <Route element={<RequireAuth adminOnly />}>
+            <Route path="/admin" element={<Navigate to="/admin/portal" replace />} />
+            <Route path="/admin/portal" element={<AdminPortal />}>
+              <Route index element={<Navigate to="orders" replace />} />
+              <Route path="orders" element={<UserOrders />} />
+              <Route path="stock" element={<StockMgmt />} />
+            </Route>
+          </Route>
+        </Routes>
+      </main>
     </>
   )
 }

@@ -5,7 +5,7 @@ import ContactSection from '../components/contactSection';
 
 const Home = () => {
     return (
-        <main>
+        <div>
             <LandingPage />
             <section className="catalogue" id="products">
                 <div className="catalogue-heading">
@@ -18,7 +18,7 @@ const Home = () => {
                 <AboutSection />
                 <ContactSection />
             </section>
-        </main>
+        </div>
     );
 };
 

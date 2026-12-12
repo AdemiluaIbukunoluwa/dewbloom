@@ -1,7 +1,7 @@
 import { act, render, screen } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import CheckoutReturn from '../components/checkoutForm';
+import { CheckoutReturn } from '../components/checkoutForm';
 import axiosInstance from '../utils/axios';
 
 vi.mock('../utils/axios', () => ({

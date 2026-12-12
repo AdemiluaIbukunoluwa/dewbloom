@@ -35,7 +35,7 @@ const Login = () => {
         }
     };
     return (
-        <main className="login-page">
+        <div className="login-page">
             <section className="login-card" aria-labelledby="login-title">
                 <p className="login-eyebrow">Welcome back</p>
                 <p className="login-intro">Sign in to pick up where your self-care ritual left off.</p>
@@ -74,7 +74,7 @@ const Login = () => {
                     New to dewbloom? <a href="/signup">Create an account</a>
                 </p>
             </section>
-        </main>
+        </div>
     )
 }
 

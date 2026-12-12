@@ -1,6 +1,6 @@
 const LandingPage = () => {
     return (
-        <main>
+        <div>
                        <section className="hero">
                 <div className="hero-copy">
                     <p className="eyebrow">Good things grow naturally</p>
@@ -21,7 +21,7 @@ const LandingPage = () => {
                     />
                 </div>
             </section>
-        </main>
+        </div>
     );
 };
 

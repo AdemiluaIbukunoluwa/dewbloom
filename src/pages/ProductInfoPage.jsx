@@ -126,13 +126,13 @@ const ProductPage = () => {
 
     if (!product) {
         return (
-            <main className="product-page">
+            <div className="product-page">
                 <Link className="back-link" to="/">← Back to shop</Link>
                 <p className="product-page-status" role={result?.error ? 'alert' : 'status'}>
                     {result?.error ? 'Could not load this product. Please try again later.' :
                         result ? 'Product not found.' : 'Loading product...'}
                 </p>
-            </main>
+            </div>
         );
     }
 
@@ -140,7 +140,7 @@ const ProductPage = () => {
     const image = product.image || product.imageUrl;
     
     return (
-        <main className="product-page">
+        <div className="product-page">
             <Link className="back-link" to="/">← Back to shop</Link>
             <div className="product-page-layout">
                 <ProductImage name={name} type={type} image={image} variant="detail" />
@@ -206,7 +206,7 @@ const ProductPage = () => {
                     </div>
                 </section>
             </div>
-        </main>
+        </div>
     );
 };
 
